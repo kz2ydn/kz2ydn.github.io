@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>页面未找到 - 杨树湾</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: #1a1a1a;
+            font-family: "宋体", SimSun, serif;
+            color: #ccc;
+            text-align: center;
+        }
+        .hall-container {
+            max-width: 800px;
+            margin: 60px auto;
+            position: relative;
+        }
+        .hall-image {
+            width: 100%;
+            border: 3px solid #333;
+        }
+        .led-board {
+            position: absolute;
+            top: 15%;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #000;
+            color: #ff3300;
+            font-family: "Courier New", monospace;
+            font-size: 20px;
+            padding: 8px 30px;
+            border: 2px solid #330000;
+            letter-spacing: 3px;
+        }
+        .ticket-area {
+            position: absolute;
+            bottom: 25%;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .ticket {
+            width: 60px;
+        }
+        .message {
+            margin-top: 30px;
+            color: #666;
+            font-size: 14px;
+        }
+        .message .small {
+            display: block;
+            margin-top: 10px;
+            font-size: 12px;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="hall-container">
+        
+        <!-- 办事大厅照片 -->
+        < img src="images/hall.jpg" alt="" class="hall-image">
+        
+        <!-- 电子公告板 -->
+        <div class="led-board">请09号到3号窗口<br>杨树湾欢迎您</div>
+        
+        <!-- 09号号码牌 -->
+        <div class="ticket-area">
+            < img src="images/ticket.jpg" alt="09号" class="ticket">
+        </div>
+        
+    </div>
+    
+    <div class="message">
+        页面未找到
+        <span class="small">这个页面并不存在，但您也不是真的在这里。</span>
+    </div>
+    
+</body>
+</html>
